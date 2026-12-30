@@ -7,14 +7,13 @@ html.cx-step1-mobile :is(.cx-splitter-wrapper,.cx-splitter-content:last-child,.p
 #cx-step1-overlay{position:fixed!important;inset:0!important;z-index:10001!important;background:rgba(0,0,0,.55)!important;opacity:0!important;visibility:hidden!important;transition:opacity .22s ease!important}
 #cx-step1-overlay.open{opacity:1!important;visibility:visible!important}
 .cx-step1-head{display:flex!important;align-items:center!important;justify-content:space-between!important;padding:18px 16px!important;border-bottom:1px solid rgba(255,255,255,.2)!important;font-size:18px!important;font-weight:700!important}
+.cx-step1-version{font-size:11px!important;font-weight:400!important;color:#8fa3b8!important;margin-left:8px!important;vertical-align:middle!important}
 .cx-step1-close{border:0!important;background:transparent!important;color:#fff!important;font-size:28px!important;line-height:1!important}
 .cx-step1-group{padding:14px 16px 6px!important;color:#b8c6d3!important;font-size:12px!important;border-bottom:1px solid rgba(255,255,255,.08)!important}
 .cx-step1-item{display:block!important;width:100%!important;box-sizing:border-box!important;padding:14px 16px!important;color:#fff!important;text-decoration:none!important;border-bottom:1px solid rgba(255,255,255,.12)!important;font-size:16px!important;touch-action:manipulation!important}
 @media(max-width:700px){
+html.cx-step1-mobile .main-container:not(:has(xyw-1500g)){height:auto!important;min-height:100dvh!important;overflow:visible!important}
 html.cx-step1-mobile xyw-8100{display:block!important;width:100%!important;min-width:0!important}
-html.cx-step1-mobile .main-container:has(.cx-step3-wrap){height:auto!important;min-height:100dvh!important;overflow:visible!important}
-html.cx-step1-mobile :is(.page-container,.w-max,.page-dox-wrapper):has(.cx-step3-wrap){height:auto!important;min-height:0!important;overflow:visible!important}
-html.cx-step1-mobile .page-dox-wrapper:has(.cx-step3-wrap)>*{display:block!important;min-width:0!important}
 html.cx-step1-mobile xyw-8100 :is(.content-container,.page-dox-wrapper){display:block!important;width:100%!important;overflow:visible!important}
 html.cx-step1-mobile xyw-8100 .content-container>*{width:100%!important;min-width:0!important;box-sizing:border-box!important}
 html.cx-step1-mobile xyw-8100 .content-right,html.cx-step1-mobile xyw-8100 .content-right>*{display:block!important;width:100%!important;min-width:0!important;max-width:100%!important;box-sizing:border-box!important}
@@ -28,10 +27,6 @@ html.cx-step1-mobile xyw-8100 .group-punch{display:flex!important;align-items:ce
 html.cx-step1-mobile xyw-8100 .group-punch :is(cx-select,.select-wrapper){width:52px!important}
 html.cx-step1-mobile xyw-8100 .group-punch :is(cx-edit,.input-wrapper){width:64px!important}
 html.cx-step1-mobile xyw-8100 .group-punch :is(input,select){width:100%!important}
-html.cx-step1-mobile :is(.cx-step3-source,.cx-step3-hidden){display:none!important}
-html.cx-step1-mobile .cx-step3-wrap{width:100%!important}
-html.cx-step1-mobile .cx-step3-wrap textarea{display:block!important;width:100%!important;min-height:96px!important;padding:10px!important;box-sizing:border-box!important;border:1px solid #9aaabd!important;border-radius:6px!important;font:16px/1.45 inherit!important;resize:vertical!important}
-html.cx-step1-mobile .cx-step3-count{display:block!important;margin-top:4px!important;text-align:right!important;color:#607080!important;font-size:12px!important}
 html.cx-step1-mobile xyw-8200g{width:100%!important;min-width:0!important}
 html.cx-step1-mobile xyw-8200g :is(.app-content,.content-container){display:block!important;width:100%!important;min-width:0!important;box-sizing:border-box!important}
 html.cx-step1-mobile xyw-8200g :is(.content-left,.content-left>div){width:100%!important;min-width:0!important;box-sizing:border-box!important}
@@ -49,8 +44,8 @@ html.cx-step1-mobile xyw-8200g .xyw8200g-content cx-grid{display:block!important
 #cx-month-keynav .cx-month-keynav-left{grid-column:1!important;grid-row:2!important}
 #cx-month-keynav .cx-month-keynav-down{grid-column:2!important;grid-row:2!important}
 #cx-month-keynav .cx-month-keynav-right{grid-column:3!important;grid-row:2!important}
-html.cx-step1-mobile xyw-8200g .app-content{zoom:.75!important}
+html.cx-step1-mobile xyw-8200g .app-content{transform:scale(.75)!important;transform-origin:top left!important}
 }
 
 
-@media(max-width:380px){html.cx-step1-mobile xyw-8200g .app-content{zoom:.65!important}}
+@media(max-width:380px){html.cx-step1-mobile xyw-8200g .app-content{transform:scale(.65)!important}}
